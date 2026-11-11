@@ -160,7 +160,7 @@ Unityクライアントエンジニア（最適化担当）
 - 選択したモデルを Amazon S3 からダウンロードし、音源分離の推論処理を端末内で実行する構成を採用
 - 広告による収益化を想定し、端末内で推論する方式を選択
 - Claude / ChatGPT を主体として、モデルの量子化などの最適化に取り組んだ
-- Claude Code を活用して開発（未公開・開発中）
+- Claude Code を活用して開発（Firebase App Distribution で配布しテスト中・開発中）
 
 ### ブラウザ内で処理が完結するWebツールの開発
 
@@ -175,11 +175,6 @@ Unityクライアントエンジニア（最適化担当）
 - 既存の Objective-C コードを活かしながら、旧 WebView を WKWebView に置き換え、通信を NSURLSession による非同期 HTTPS に移行
 
 [公開リポジトリ](https://github.com/mtakagi/SevenFourRetro)
-
-### レガシーmacOSアプリのSwift移行
-
-- 約20年前に Objective-C で作成された掲示板ブラウザのSwiftへの移行に着手
-- Claude Code による実装と Codex によるレビューを組み合わせて移行を進行中
 
 ### その他の開発・技術検証
 
