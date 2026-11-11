@@ -169,6 +169,13 @@ Unityクライアントエンジニア（最適化担当）
 - ファイル内容の判定に libmagic を WebAssembly（WASM）で利用
 - Cloudflare の利用経験を得ることも目的として開発
 
+### レガシーmacOSアプリの現行環境対応・公開
+
+- Claude Code を活用し、約20年前に開発された Objective-C / Cocoa 製の掲示板ブラウザを macOS 26 以降の Appleシリコン・Intel Mac に対応させ、ソースコードを公開
+- 既存の Objective-C コードを活かしながら、旧 WebView を WKWebView に置き換え、通信を NSURLSession による非同期 HTTPS に移行
+
+[公開リポジトリ](https://github.com/mtakagi/SevenFourRetro)
+
 ### レガシーmacOSアプリのSwift移行
 
 - 約20年前に Objective-C で作成された掲示板ブラウザのSwiftへの移行に着手
