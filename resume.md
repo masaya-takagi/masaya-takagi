@@ -42,6 +42,7 @@ Unity / C#を中心に10年以上のモバイルクライアント開発経験�
 - MV(R)P + DI + UniTaskを用いたクライアントアーキテクチャ設計
 - VContainer、R3 / UniRxを用いた疎結合な実装
 - iOS / AndroidのOS機能連携およびUnityネイティブプラグイン開発
+- React Native / TypeScriptを用いたモバイルアプリ開発
 - Flutterを用いたクロスプラットフォーム開発の技術検証
 
 ### パフォーマンス最適化
@@ -72,6 +73,7 @@ Unity / C#を中心に10年以上のモバイルクライアント開発経験�
 - Java
 - Objective-C
 - Flutter
+- React Native
 - ONNX
 - Firebase App Distribution
 
@@ -85,9 +87,7 @@ Unity / C#を中心に10年以上のモバイルクライアント開発経験�
 - uGUI / NGUI
 
 ### Web・バックエンド
-- TypeScript（技術検証・個人開発）
-- Go
-- Ruby
+- TypeScript
 - Node.js
 - Supabase
 - Cloudflare
@@ -118,36 +118,6 @@ Unity / C#を中心に10年以上のモバイルクライアント開発経験�
 Swift / Kotlin / ONNX / Claude Code / ChatGPT / Amazon S3 / Firebase App Distribution
 
 広告による収益化を想定したiOS・Android向け音源分離アプリを個人開発し、設計・実装からモデル最適化の検討、テスト配布までを担当しています。推論処理を端末内で実行するため、Swift / Kotlinでアプリを実装し、選択したONNXモデルをAmazon S3からダウンロードして利用する構成を設計しました。Claude Codeを実装に活用するとともに、Claude / ChatGPTを主体としてモデルの量子化等による最適化を検討し、モデル取得から音源分離までの機能を実装しました。Firebase App Distributionでテスト配布を行い、現在も公開に向けて開発を継続しています。
-
----
-
-## Claude Code・Codexを活用したSwiftライブラリ改善（2026年）
-
-役割  
-個人開発（バグ修正・最適化・ベンチマーク・公開）
-
-使用技術  
-Swift / Claude Code / Codex / GitHub
-
-公開済みの文字列圧縮ライブラリSwift移植版において、既存の圧縮結果との互換性を維持しながら、不具合の修正とメモリ効率の改善に取り組みました。Claude Codeによる実装とCodexによるコードレビューを組み合わせてバグ修正・最適化を進め、圧縮結果の互換性と変更前後の性能を検証しました。その結果、Base64圧縮時のメモリ確保回数を907回から18回へ削減し（1.2.0 → 1.3.0、公開ベンチマークのLatin文章入力・p50）、改善後のコードとベンチマークを公開しました。
-
-公開リポジトリ  
-https://github.com/takagi-denki/lzstring-swift
-
----
-
-## レガシーmacOSアプリの現代化（2026年）
-
-役割  
-個人開発（現行化・リファクタリング・公開）
-
-使用技術  
-Objective-C / Cocoa / WKWebView / NSURLSession / Claude Code / GitHub
-
-約20年前に開発されたObjective-C / Cocoa製掲示板ブラウザを現行のmacOS環境で利用できるようにするため、既存コードを活かした改修を個人で担当しました。Claude Codeを活用してコードの理解と修正を進め、旧WebViewをWKWebViewへ置き換えるとともに、通信処理をNSURLSessionによる非同期HTTPSへ移行しました。これにより、macOS 26以降のAppleシリコン・Intel Macの両方に対応させ、改修後のソースコードを公開しました。
-
-公開リポジトリ  
-https://github.com/mtakagi/SevenFourRetro
 
 ---
 
@@ -244,6 +214,9 @@ Unityクライアント開発を担当。
 - 編成UIなどの画面実装
 - VContainer / R3を用いたMV(R)Pでの画面開発
 - GitHub Actionsによるアセットビルド自動化
+
+### 仮想通貨ウォレットアプリ新規開発（2022年7月〜8月）
+React Native / TypeScriptを用いたモバイルアプリの設計・実装を担当。
 
 ### モバイルゲーム開発サポート（2021）
 担当業務
