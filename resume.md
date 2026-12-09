@@ -151,6 +151,24 @@ Unity / C# / VContainer / R3 / UniTask / GitHub Actions
 
 ---
 
+## React Native・Kotlinによるウォレットアプリ開発（2020〜2022年）
+
+役割
+
+モバイルアプリエンジニア（設計・実装）
+
+チーム規模
+
+新規開発：約20名 / 大規模アップデート：約30名
+
+使用技術
+
+React Native / TypeScript / Kotlin / Android Studio / Visual Studio Code
+
+ウォレット関連の複数案件で、React Native / TypeScriptによる新規アプリ開発と、KotlinによるAndroidアプリの大規模アップデートを担当しました。2022年7月〜8月の仮想通貨ウォレットアプリ新規開発では、React Native / TypeScriptを用いた画面の設計・実装に加え、ネイティブプラグインを利用したOS機能との連携を行いました。また、2020年8月〜2022年3月のウォレットアプリの大規模アップデートでは、Kotlinを用いてクリーンアーキテクチャを取り入れた設計・実装と新規機能の追加を担当しました。これらの案件を通じて、React Nativeによる画面・OS機能連携の実装と、KotlinによるAndroidネイティブ機能開発の両面から、ウォレットアプリの新規開発・機能拡張に貢献しました。
+
+---
+
 ## モバイルゲーム シリアライザ最適化（ディライトワークス）
 
 役割  
